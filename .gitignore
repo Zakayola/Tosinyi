@@ -1,0 +1,38 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Node
+node_modules/
+.npm
+npm-debug.log*
+
+# Next.js
+packages/frontend/.next/
+packages/frontend/out/
+
+# Build outputs
+dist/
+*.js.map
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Turborepo
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+*.swp
+*.swo
+
+# Stellar CLI
+.stellar/
+*.wasm

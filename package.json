@@ -1,0 +1,34 @@
+{
+  "name": "sorovault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Decentralized Asset Vault & Conditional Release Protocol on Stellar/Soroban",
+  "author": "AlAfiz <https://github.com/AlAfiz>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zakayola/sorovault.git"
+  },
+  "workspaces": [
+    "packages/backend",
+    "packages/frontend"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "packageManager": "npm@10.8.0"
+}

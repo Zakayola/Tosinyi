@@ -1,0 +1,36 @@
+{
+  "vaults": [
+    {
+      "id": 0,
+      "creator": "GCEZWKCA5VLDNRLN3RPRJMRZOX3Z6G5CHCGKD4ELZQRKEMZFRZWNBE",
+      "beneficiary": "GBDXSAOVKZKVKZ3AJHUWOVQT7J3FXJBFB3J5FDOQ3MGKRVG3DFAXSV",
+      "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+      "amount": "5000000000",
+      "kind": "TimeLock",
+      "status": "Active",
+      "unlock_ledger": 800000,
+      "approvals_required": 0,
+      "approvals_received": 0,
+      "approvers": [],
+      "oracle": "GCEZWKCA5VLDNRLN3RPRJMRZOX3Z6G5CHCGKD4ELZQRKEMZFRZWNBE",
+      "created_at": 750000,
+      "indexed_at": "2024-12-01T10:00:00.000Z"
+    },
+    {
+      "id": 1,
+      "creator": "GBDXSAOVKZKVKZ3AJHUWOVQT7J3FXJBFB3J5FDOQ3MGKRVG3DFAXSV",
+      "beneficiary": "GCEZWKCA5VLDNRLN3RPRJMRZOX3Z6G5CHCGKD4ELZQRKEMZFRZWNBE",
+      "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+      "amount": "10000000000",
+      "kind": "Milestone",
+      "status": "Unlocked",
+      "unlock_ledger": 0,
+      "approvals_required": 0,
+      "approvals_received": 0,
+      "approvers": [],
+      "oracle": "GCEZWKCA5VLDNRLN3RPRJMRZOX3Z6G5CHCGKD4ELZQRKEMZFRZWNBE",
+      "created_at": 760000,
+      "indexed_at": "2024-12-02T14:30:00.000Z"
+    }
+  ]
+}

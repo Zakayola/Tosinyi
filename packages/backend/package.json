@@ -1,0 +1,28 @@
+{
+  "name": "@sorovault/backend",
+  "version": "0.1.0",
+  "description": "SoroVault off-chain indexer and REST API (Fastify / TypeScript)",
+  "author": "AlAfiz <https://github.com/AlAfiz>",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint \"src/**/*.ts\"",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@fastify/sensible": "^5.5.0",
+    "@stellar/stellar-sdk": "^12.3.0",
+    "fastify": "^4.27.0",
+    "pino-pretty": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.5"
+  }
+}

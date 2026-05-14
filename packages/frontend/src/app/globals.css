@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Root variables ── */
+:root {
+  --color-bg:       #0f0f1a;
+  --color-card:     #16162a;
+  --color-border:   rgba(83, 97, 240, 0.2);
+  --color-accent:   #5361f0;
+  --color-accent-2: #7389f8;
+}
+
+/* ── Base ── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(83, 97, 240, 0.25), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(115, 137, 248, 0.1), transparent);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(83, 97, 240, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(83, 97, 240, 0.7);
+}
+
+/* ── Selection ── */
+::selection {
+  background: rgba(83, 97, 240, 0.4);
+  color: #fff;
+}
+
+/* ── Utility classes ── */
+@layer components {
+  .card {
+    @apply bg-surface-card border border-surface-border rounded-2xl;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:border-vault-500/50 hover:shadow-lg hover:shadow-vault-500/10 hover:-translate-y-0.5;
+  }
+
+  .btn-primary {
+    @apply bg-vault-600 hover:bg-vault-500 text-white font-semibold px-5 py-2.5 rounded-xl
+           transition-all duration-200 hover:shadow-lg hover:shadow-vault-500/25
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply border border-surface-border hover:border-vault-500/50 text-gray-300 hover:text-white
+           font-medium px-5 py-2.5 rounded-xl transition-all duration-200 active:scale-95;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .address-mono {
+    @apply font-mono text-xs text-gray-400 bg-surface-hover px-2 py-0.5 rounded-md;
+  }
+
+  .input-field {
+    @apply w-full bg-surface-hover border border-surface-border rounded-xl px-4 py-3
+           text-white placeholder-gray-500 focus:outline-none focus:border-vault-500/60
+           focus:ring-2 focus:ring-vault-500/20 transition-all duration-200;
+  }
+
+  .stat-card {
+    @apply card p-5 flex flex-col gap-1;
+  }
+
+  .glow-ring {
+    @apply ring-2 ring-vault-500/30;
+  }
+}
